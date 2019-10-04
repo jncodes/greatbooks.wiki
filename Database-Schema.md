@@ -3,7 +3,8 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | null false, primary key   |
-| username        | string    | null false, index, unique |
+| name            | string    | null false                |
+| email           | string    | null false, index, unique |
 | password_digest | string    | null false                |
 | session_token   | string    | null false, index, unique |
 | created_at      | datetime  | null false                |
