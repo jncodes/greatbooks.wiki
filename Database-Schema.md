@@ -26,8 +26,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | null false, primary key   |
-| name        | string    | null false                |
-| user_id     | integer   | null false, index         |
+| shelf_id    | integer   | null false, index         |
 | book_id     | string    | null false, index         |
 | created_at  | datetime  | null false                |
 | updated_at  | datetime  | null false                |
