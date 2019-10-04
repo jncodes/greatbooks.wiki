@@ -15,7 +15,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | null false, primary key   |
 | name        | string    | null false                |
-| exclusive   | boolean   | null false                |
+| exclusive   | boolean   | default false, null false |
 | user_id     | integer   | null false, index         |
 | created_at  | datetime  | null false                |
 | updated_at  | datetime  | null false                |
@@ -26,11 +26,11 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | null false, primary key   |
 | name        | string    | null false                |
-| exclusive   | boolean   | default false, null false |
 | user_id     | integer   | null false, index         |
 | book_id     | string    | null false, index         |
 | created_at  | datetime  | null false                |
 | updated_at  | datetime  | null false                |
+* model level validation for uniqueness of (shelf_id, book_id)
 
 ## reviews
 
@@ -43,3 +43,4 @@
 | book_id      | string    | null false, index       |
 | created_at   | datetime  | null false              |
 | updated_at   | datetime  | null false              |
+* model level validation for uniqueness of (review_id, user_id, book_id)
