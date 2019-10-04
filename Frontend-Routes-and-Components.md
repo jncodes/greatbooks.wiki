@@ -7,22 +7,18 @@ Components are organized as listed below:
 ***
 Routes (defined in App) will render components via the Main Component as listed below:
 * /
-  * If logged out: Home (About / Browse / Sign-Up / Sign-In )
-  * If logged in: Home (Feed / Currently Reading / 
-* /user/sign_in
+  * If logged out: Home (About / Browse & view reviews / Sign-Up / Sign-In )
+  * If logged in: Home ( Books & Shelves / Write reviews / Sign-Out)
+* /sign_in
   * SessionForm
-* /user/sign_up
+* /sign_up
   * SessionForm
-* /user/show/:userId
-  * If logged out: displays random user profile w/ sign-in prompt
-  * If logged in: shows specific user profile (current user and other users)
-* /genres
-  * Browse - Genre Index page
-* /genres/genre
-  * Genre Profile page
-* /author/show/:authorId
-  * Author Profile page
-* /book/show/:bookId
-  * Book Profile page
-* /review/list/:listId
-  * My Books & BookShelves
+* /search
+  * Display user search results
+* /users/books/:userId
+  * If logged in: user homepage
+  * Read-only view of other users' homepages
+  * Shows specific user's books, bookshelves, and reviews
+* /books/show/:bookId
+  * Book profile page w/ ratings and reviews
+  * Shows user data/status if logged in
