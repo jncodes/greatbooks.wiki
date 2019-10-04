@@ -40,6 +40,6 @@
 | rating       | integer   | null false              |
 | review       | text      |                         |
 | user_id      | integer   | null false, index       |
-| book_id      | integer   | null false, index       |
+| book_id      | string    | null false, index       |
 | created_at   | datetime  | null false              |
 | updated_at   | datetime  | null false              |
