@@ -19,6 +19,7 @@
 | user_id     | integer   | null false, index         |
 | created_at  | datetime  | null false                |
 | updated_at  | datetime  | null false                |
+* model-level constraint on exclusive true shelves
 
 ## shelvedbooks
 
@@ -30,7 +31,7 @@
 | book_id     | string    | null false, index         |
 | created_at  | datetime  | null false                |
 | updated_at  | datetime  | null false                |
-* model level validation for uniqueness of (shelf_id, book_id)
+* model-level validation for uniqueness of (shelf_id, book_id)
 
 ## reviews
 
@@ -43,4 +44,4 @@
 | book_id      | string    | null false, index       |
 | created_at   | datetime  | null false              |
 | updated_at   | datetime  | null false              |
-* model level validation for uniqueness of (review_id, user_id, book_id)
+* model-level validation for uniqueness of (review_id, user_id, book_id)
