@@ -26,7 +26,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | null false, primary key   |
 | name        | string    | null false                |
-| exclusive   | boolean   | null false                |
+| exclusive   | boolean   | default false, null false |
 | user_id     | integer   | null false, index, unique |
 | book_id     | string    | null false, index, unique |
 | created_at  | datetime  | null false                |
