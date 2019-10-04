@@ -43,4 +43,4 @@
 | book_id      | string    | null false, index       |
 | created_at   | datetime  | null false              |
 | updated_at   | datetime  | null false              |
-* model-level validation for uniqueness of (review_id, user_id, book_id)
+* model-level validation for uniqueness of (user_id, book_id)
