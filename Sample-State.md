@@ -22,17 +22,28 @@
         title: "To Kill a Mockingbird",
         author: "Harper Lee",
         genre: "Fiction",
-        user_ids: [4, 10, 35, 153, 892],
-        shelf_ids: [94, 12, 53, 52, 70],
+        ...
       },
       24: {
         id: 24,
         title: "Between the World and Me",
         author: "Ta-Nehisi Coates",
         genre: "American History",
-        user_ids: [42, 130, 1, 13, 88],
-        shelf_ids: [29, 21, 54, 90],
+        ...
       },
+    shelved_books: {
+      5: {
+        id: 5,
+        book_id: 24,
+        shelf_id: 96,
+      },
+      9: {
+        id: 9,
+        book_id: 73,
+        shelf_id: 16,
+      },
+      ...
+    },
     shelves: {
       94: {
         id: 94,
