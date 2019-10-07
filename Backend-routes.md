@@ -9,6 +9,10 @@
 `only:[:create, :destroy]`
 * POST /api/session - login
 * DELETE /api/session - logout
+### shelved_books
+`only: [:create, :destroy]`
+* POST api/shelved_books - create new joins relationship
+* DELETE api/shelved_books/:id - delete joins relationship
 ### shelves
 `only: [:create, :destroy, :update]`
 * POST api/shelves - create new shelf
