@@ -10,17 +10,6 @@
 | created_at      | datetime  | null false                |
 | updated_at      | datetime  | null false                |
 
-## shelves
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | null false, primary key   |
-| name        | string    | null false                |
-| exclusive   | boolean   | default false, null false |
-| user_id     | integer   | null false, index         |
-| created_at  | datetime  | null false                |
-| updated_at  | datetime  | null false                |
-* model-level constraint on exclusive true shelves
 
 ## shelvedbooks
 
@@ -32,6 +21,18 @@
 | created_at  | datetime  | null false                |
 | updated_at  | datetime  | null false                |
 * model-level validation for uniqueness of (shelf_id, book_id)
+
+## shelves
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | null false, primary key   |
+| name        | string    | null false                |
+| exclusive   | boolean   | default false, null false |
+| user_id     | integer   | null false, index         |
+| created_at  | datetime  | null false                |
+| updated_at  | datetime  | null false                |
+* model-level constraint on exclusive true shelves
 
 ## reviews
 
