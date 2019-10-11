@@ -15,6 +15,8 @@ Routes (defined in App) will render components via the Main Component as listed 
   * SessionForm
 * /search
   * Display user search results
+* /genres/:subject
+  * Displays a subject-based search result 
 * /users/books/:userId
   * If logged in: user homepage
   * Read-only view of other users' homepages
